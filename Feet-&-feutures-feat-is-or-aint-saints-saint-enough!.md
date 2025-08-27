@@ -1,0 +1,1 @@
+Propper MD files, here instead of the big platforms might be ok way to do stuff
